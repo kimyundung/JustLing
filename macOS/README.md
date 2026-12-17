@@ -1,4 +1,4 @@
-# Reading Lens
+# JustLing
 
 按 PRD v4 实现的 macOS 原生菜单栏应用，要求 macOS 13 或更高版本及 Swift 命令行工具。
 
@@ -6,15 +6,15 @@
 
 ```sh
 bash macOS/scripts/build.sh
-open 'macOS/build/Reading Lens.app'
+open 'macOS/build/JustLing.app'
 ```
 
-菜单栏点击「授予辅助功能权限」，在系统设置允许 Reading Lens，必要时退出后重开。默认示例模式不联网，适合先验证浏览器、预览 PDF、TextEdit 的选区读取和定位。示例内容有明确标记，不作为真实译文。
+菜单栏点击「授予辅助功能权限」，在系统设置允许 JustLing，必要时退出后重开。默认示例模式不联网，适合先验证浏览器、预览 PDF、TextEdit 的选区读取和定位。示例内容有明确标记，不作为真实译文。
 
 真实翻译：在本机终端安全配置 OPENAI_API_KEY 后，从同一个终端直接运行可执行文件（Finder 启动不会继承终端变量）：
 
 ```sh
-'macOS/build/Reading Lens.app/Contents/MacOS/TranslateE'
+'macOS/build/JustLing.app/Contents/MacOS/JustLing'
 ```
 
 在菜单栏切换「示例模式 / 真实翻译」。不保存 Key，不打印服务响应或密钥。请求仅包含所选文字和翻译指令。

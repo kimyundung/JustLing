@@ -5,19 +5,19 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="referrer" content="no-referrer">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline' 'unsafe-eval' 'wasm-unsafe-eval' blob: data: https://cdnjs.cloudflare.com https://cdn.jsdelivr.net https://esm.sh https://fonts.bunny.net https://fonts.googleapis.com https://fonts.gstatic.com https://unpkg.com https://persistent.oaistatic.com/plugins/visualize/; style-src 'unsafe-inline' blob: data: https://cdnjs.cloudflare.com https://cdn.jsdelivr.net https://esm.sh https://fonts.bunny.net https://fonts.googleapis.com https://fonts.gstatic.com https://unpkg.com https://persistent.oaistatic.com/plugins/visualize/charts/; img-src blob: data: https://cdnjs.cloudflare.com https://cdn.jsdelivr.net https://esm.sh https://fonts.bunny.net https://fonts.googleapis.com https://fonts.gstatic.com https://unpkg.com; font-src blob: data: https://cdnjs.cloudflare.com https://cdn.jsdelivr.net https://esm.sh https://fonts.bunny.net https://fonts.googleapis.com https://fonts.gstatic.com https://unpkg.com; media-src blob: data: https://cdnjs.cloudflare.com https://cdn.jsdelivr.net https://esm.sh https://fonts.bunny.net https://fonts.googleapis.com https://fonts.gstatic.com https://unpkg.com; worker-src blob:; connect-src blob: data:; frame-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
-<title>Reading Lens</title>
+<title>JustLing</title>
 <style>:root{color-scheme:light dark;background:light-dark(rgb(255 255 255), rgb(24 24 24))}html,body{margin:0}body{box-sizing:border-box;padding:1rem;background:inherit}iframe{display:block;width:100%;height:calc(100vh - 2rem);margin:0 auto;border:0}</style>
 
 </head>
 <body>
-<iframe id="codex-visualization" sandbox="allow-scripts" referrerpolicy="no-referrer" title="Reading Lens" data-srcdoc="&lt;!doctype html&gt;
+<iframe id="codex-visualization" sandbox="allow-scripts" referrerpolicy="no-referrer" title="JustLing" data-srcdoc="&lt;!doctype html&gt;
 &lt;html lang=&quot;en&quot; data-visualize-standalone&gt;
 &lt;head&gt;
 &lt;meta charset=&quot;utf-8&quot;&gt;
 &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;&gt;
 &lt;meta name=&quot;referrer&quot; content=&quot;no-referrer&quot;&gt;
 &lt;meta http-equiv=&quot;Content-Security-Policy&quot; content=&quot;default-src &#x27;none&#x27;; script-src &#x27;unsafe-inline&#x27; &#x27;unsafe-eval&#x27; &#x27;wasm-unsafe-eval&#x27; blob: data: https://cdnjs.cloudflare.com https://cdn.jsdelivr.net https://esm.sh https://fonts.bunny.net https://fonts.googleapis.com https://fonts.gstatic.com https://unpkg.com https://persistent.oaistatic.com/plugins/visualize/; style-src &#x27;unsafe-inline&#x27; blob: data: https://cdnjs.cloudflare.com https://cdn.jsdelivr.net https://esm.sh https://fonts.bunny.net https://fonts.googleapis.com https://fonts.gstatic.com https://unpkg.com https://persistent.oaistatic.com/plugins/visualize/charts/; img-src blob: data: https://cdnjs.cloudflare.com https://cdn.jsdelivr.net https://esm.sh https://fonts.bunny.net https://fonts.googleapis.com https://fonts.gstatic.com https://unpkg.com; font-src blob: data: https://cdnjs.cloudflare.com https://cdn.jsdelivr.net https://esm.sh https://fonts.bunny.net https://fonts.googleapis.com https://fonts.gstatic.com https://unpkg.com; media-src blob: data: https://cdnjs.cloudflare.com https://cdn.jsdelivr.net https://esm.sh https://fonts.bunny.net https://fonts.googleapis.com https://fonts.gstatic.com https://unpkg.com; worker-src blob:; connect-src blob: data:; frame-src &#x27;none&#x27;; object-src &#x27;none&#x27;; base-uri &#x27;none&#x27;; form-action &#x27;none&#x27;&quot;&gt;
-&lt;title&gt;Reading Lens&lt;/title&gt;
+&lt;title&gt;JustLing&lt;/title&gt;
 &lt;style&gt;:root {
   color-scheme: light dark;
   background-color: var(
@@ -1844,28 +1844,28 @@ html&gt;body{padding:0}&lt;/style&gt;
 })();
 &lt;/script&gt;
 &lt;style&gt;
-#reading-lens{color-scheme:light dark;--ink:light-dark(#28243a,#eee9f9);--dim:light-dark(#686078,#bcb1cc);--paper:light-dark(#fcfaf5,#221e29);--panel:light-dark(#fff,#30283d);--line:light-dark(#e7dfec,#514461);--mark:light-dark(#e7dbff,#564075);color:var(--ink);font:14px/1.5 Inter,system-ui,sans-serif}
-#reading-lens [hidden]{display:none!important}
-#reading-lens .window{position:relative;background:var(--paper);border:1px solid var(--line);border-radius:16px;overflow:hidden}
-#reading-lens header{display:flex;align-items:center;gap:12px;padding:12px 16px;background:var(--panel);border-bottom:1px solid var(--line);color:var(--dim)}
-#reading-lens .dots{letter-spacing:3px;color:light-dark(#8668ae,#b8a0d8)}
-#reading-lens article{max-width:650px;margin:auto;padding:clamp(20px,5vw,50px);font:clamp(18px,2.6vw,23px)/1.65 Georgia,serif}
-#reading-lens h2{font-size:clamp(29px,5vw,51px);line-height:1.1;margin:0 0 18px;letter-spacing:-.04em}
-#reading-lens article p{margin:0 0 16px}
-#reading-lens article ::selection,#reading-lens .sample-active{background:var(--mark);color:var(--ink)}
-#reading-lens .tail{height:var(--room,0px)}
-#reading-lens .popup{box-sizing:border-box;position:absolute;z-index:2;width:max-content;max-width:min(calc(100% - 24px),var(--width,480px));padding:14px 16px;border:1px solid var(--line);border-radius:var(--radius,14px);background:var(--panel);box-shadow:0 10px 28px light-dark(#38254a24,#100b1c88);transform-origin:var(--anchor,24px) top;animation:lens-enter 180ms cubic-bezier(.2,.75,.25,1) both;overflow-wrap:anywhere}
-#reading-lens .popup::before{content:&quot;&quot;;position:absolute;left:var(--anchor,24px);top:-5px;width:8px;height:8px;transform:translateX(-50%) rotate(45deg);background:var(--panel);border-top:1px solid var(--line);border-left:1px solid var(--line)}
+#justling{color-scheme:light dark;--ink:light-dark(#28243a,#eee9f9);--dim:light-dark(#686078,#bcb1cc);--paper:light-dark(#fcfaf5,#221e29);--panel:light-dark(#fff,#30283d);--line:light-dark(#e7dfec,#514461);--mark:light-dark(#e7dbff,#564075);color:var(--ink);font:14px/1.5 Inter,system-ui,sans-serif}
+#justling [hidden]{display:none!important}
+#justling .window{position:relative;background:var(--paper);border:1px solid var(--line);border-radius:16px;overflow:hidden}
+#justling header{display:flex;align-items:center;gap:12px;padding:12px 16px;background:var(--panel);border-bottom:1px solid var(--line);color:var(--dim)}
+#justling .dots{letter-spacing:3px;color:light-dark(#8668ae,#b8a0d8)}
+#justling article{max-width:650px;margin:auto;padding:clamp(20px,5vw,50px);font:clamp(18px,2.6vw,23px)/1.65 Georgia,serif}
+#justling h2{font-size:clamp(29px,5vw,51px);line-height:1.1;margin:0 0 18px;letter-spacing:-.04em}
+#justling article p{margin:0 0 16px}
+#justling article ::selection,#justling .sample-active{background:var(--mark);color:var(--ink)}
+#justling .tail{height:var(--room,0px)}
+#justling .popup{box-sizing:border-box;position:absolute;z-index:2;width:max-content;max-width:min(calc(100% - 24px),var(--width,480px));padding:14px 16px;border:1px solid var(--line);border-radius:var(--radius,14px);background:var(--panel);box-shadow:0 10px 28px light-dark(#38254a24,#100b1c88);transform-origin:var(--anchor,24px) top;animation:lens-enter 180ms cubic-bezier(.2,.75,.25,1) both;overflow-wrap:anywhere}
+#justling .popup::before{content:&quot;&quot;;position:absolute;left:var(--anchor,24px);top:-5px;width:8px;height:8px;transform:translateX(-50%) rotate(45deg);background:var(--panel);border-top:1px solid var(--line);border-left:1px solid var(--line)}
 @keyframes lens-enter{from{opacity:0;transform:translateY(-5px) scale(.985)}to{opacity:1;transform:none}}
-@media(prefers-reduced-motion:reduce){#reading-lens .popup{animation:none}}
-#reading-lens .label{font-size:12px;color:var(--dim);margin:0 0 3px}
-#reading-lens .block + .block{margin-top:10px}
-#reading-lens .meaning{font-size:16px}
-#reading-lens .controls{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-top:10px;color:var(--dim)}
-#reading-lens button{font:inherit;color:var(--ink);background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:5px 10px;cursor:pointer}
-#reading-lens button[aria-pressed=true]{background:var(--mark)}
+@media(prefers-reduced-motion:reduce){#justling .popup{animation:none}}
+#justling .label{font-size:12px;color:var(--dim);margin:0 0 3px}
+#justling .block + .block{margin-top:10px}
+#justling .meaning{font-size:16px}
+#justling .controls{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-top:10px;color:var(--dim)}
+#justling button{font:inherit;color:var(--ink);background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:5px 10px;cursor:pointer}
+#justling button[aria-pressed=true]{background:var(--mark)}
 &lt;/style&gt;
-&lt;div id=&quot;reading-lens&quot; aria-label=&quot;英文阅读助手&quot;&gt;
+&lt;div id=&quot;justling&quot; aria-label=&quot;英文阅读助手&quot;&gt;
   &lt;div class=&quot;window&quot;&gt;
     &lt;header&gt;&lt;span class=&quot;dots&quot; aria-hidden=&quot;true&quot;&gt;●●●&lt;/span&gt;&lt;span&gt;阅读预览&lt;/span&gt;&lt;/header&gt;
     &lt;article lang=&quot;en&quot;&gt;
@@ -1888,7 +1888,7 @@ html&gt;body{padding:0}&lt;/style&gt;
 &lt;/div&gt;
 &lt;script&gt;
 {
-  const root = document.getElementById(&#x27;reading-lens&#x27;);
+  const root = document.getElementById(&#x27;justling&#x27;);
   const stage = root.querySelector(&#x27;.window&#x27;);
   const article = root.querySelector(&#x27;article&#x27;);
   const popup = root.querySelector(&#x27;.popup&#x27;);

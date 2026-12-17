@@ -1,4 +1,4 @@
-// 这是 Reading Lens 的主要代码。
+// 这是 JustLing 的主要代码。
 // 选中文字后，程序会显示翻译或拼音。下面分别负责界面、选中文字和请求翻译。
 import AppKit
 import SwiftUI
@@ -80,7 +80,7 @@ struct Card: View {
     var body: some View {
         VStack(alignment: .leading, spacing: 14) {
             HStack { Image(systemName: "text.magnifyingglass")
-            Text("Reading Lens").font(.caption.weight(.semibold))
+            Text("JustLing").font(.caption.weight(.semibold))
             Spacer() }.foregroundStyle(.secondary)
             if let r = result {
                 if source.range(of: "\\p{script=Han}", options: .regularExpression) != nil {
@@ -128,7 +128,7 @@ struct Card: View {
     func applicationDidFinishLaunching(_ notification: Notification) {
         NSApp.setActivationPolicy(.accessory)
         status = NSStatusBar.system.statusItem(withLength: NSStatusItem.variableLength)
-        status.button?.image = NSImage(systemSymbolName: "text.magnifyingglass", accessibilityDescription: "Reading Lens")
+        status.button?.image = NSImage(systemSymbolName: "text.magnifyingglass", accessibilityDescription: "JustLing")
         let menu = NSMenu()
         for (title, action) in [("测试浮窗与权限状态", #selector(testPanel)), ("暂停 / 恢复", #selector(togglePause)), ("示例模式 / 真实翻译", #selector(toggleMock)), ("检查权限 / 打开设置", #selector(permission)), ("配置翻译 API Key…", #selector(configureKey)), ("测试真实翻译", #selector(testTranslation)), ("退出", #selector(quit))] {
             let item = NSMenuItem(title: title, action: action, keyEquivalent: "")
@@ -209,7 +209,7 @@ struct Card: View {
     // 辅助功能权限需要用户在系统设置中开启。
     @objc func testPanel() {
         let trusted = AXIsProcessTrusted()
-        show("Reading Lens", nil, trusted ? "辅助功能已授权。请在 TextEdit 中选中文字测试；部分应用不提供可访问的选区。" : "辅助功能尚未生效。请在 Accessibility 中移除旧的 Reading Lens，再添加当前构建的应用并重启。", NSEvent.mouseLocation)
+        show("JustLing", nil, trusted ? "辅助功能已授权。请在 TextEdit 中选中文字测试；部分应用不提供可访问的选区。" : "辅助功能尚未生效。请在 Accessibility 中移除旧的 JustLing，再添加当前构建的应用并重启。", NSEvent.mouseLocation)
     }
     @objc func permission() {
         let options = [kAXTrustedCheckOptionPrompt.takeUnretainedValue() as String: true] as CFDictionary

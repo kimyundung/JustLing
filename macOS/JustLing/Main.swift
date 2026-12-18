@@ -128,7 +128,15 @@ struct Card: View {
     func applicationDidFinishLaunching(_ notification: Notification) {
         NSApp.setActivationPolicy(.accessory)
         status = NSStatusBar.system.statusItem(withLength: NSStatusItem.variableLength)
-        status.button?.image = NSImage(systemSymbolName: "text.magnifyingglass", accessibilityDescription: "JustLing")
+        // 让菜单栏标识自动适配深浅色背景。
+        if let logo = NSImage(named: "JLTemplate") {
+            logo.isTemplate = true
+            logo.size = NSSize(width: 24, height: 13.6)
+            logo.accessibilityDescription = "JustLing"
+            status.button?.image = logo
+        } else {
+            status.button?.title = "JL"
+        }
         let menu = NSMenu()
         for (title, action) in [("测试浮窗与权限状态", #selector(testPanel)), ("暂停 / 恢复", #selector(togglePause)), ("示例模式 / 真实翻译", #selector(toggleMock)), ("检查权限 / 打开设置", #selector(permission)), ("配置翻译 API Key…", #selector(configureKey)), ("测试真实翻译", #selector(testTranslation)), ("退出", #selector(quit))] {
             let item = NSMenuItem(title: title, action: action, keyEquivalent: "")

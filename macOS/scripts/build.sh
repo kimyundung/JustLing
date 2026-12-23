@@ -16,7 +16,10 @@ for size in 16 32 128 256 512; do
 done
 iconutil -c icns "$ICONSET" -o "$APP/Contents/Resources/JustLing.icns"
 
-swiftc -module-cache-path "$PWD/build/ModuleCache" -swift-version 5 JustLing/Main.swift -o "$APP/Contents/MacOS/JustLing" -framework AppKit -framework SwiftUI -framework ApplicationServices
+python3 scripts/build-pinyin.py
+cp JustLing/phrase-pinyin-data/LICENSE "$APP/Contents/Resources/phrase-pinyin-data-LICENSE.txt"
+cp build/pinyin.json "$APP/Contents/Resources/"
+swiftc -module-cache-path "$PWD/build/ModuleCache" -swift-version 5 JustLing/Main.swift JustLing/Pinyin.swift JustLing/LocalTranslation.swift -o "$APP/Contents/MacOS/JustLing" -framework AppKit -framework SwiftUI -framework ApplicationServices
 cat > "$APP/Contents/Info.plist" <<'PLIST'
 <?xml version="1.0" encoding="UTF-8"?><!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd"><plist version="1.0"><dict><key>CFBundleIdentifier</key><string>cn.translatee.readinglens</string><key>CFBundleIconFile</key><string>JustLing.icns</string><key>CFBundleName</key><string>JustLing</string><key>CFBundleExecutable</key><string>JustLing</string><key>CFBundlePackageType</key><string>APPL</string><key>LSUIElement</key><true/><key>LSMinimumSystemVersion</key><string>13.0</string></dict></plist>
 PLIST
